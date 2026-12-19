@@ -1,0 +1,5 @@
+.clice
+.zig-cache
+zig-out
+amalgamate
+amalgamate.exe
